@@ -240,5 +240,5 @@ winpty python
 [anaconda-instructions]: https://carpentries.github.io/workshop-template/#python
 [anaconda-website]: https://www.anaconda.com/
 [gitbash]: https://gitforwindows.org
-[zipfile1]: {{ site.url }}{{ site.baseurl }}/data/python-esces-data.zip
+[zipfile1]: data/python-esces-data.zip
 
